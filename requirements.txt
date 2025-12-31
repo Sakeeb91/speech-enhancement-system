@@ -1,0 +1,27 @@
+# Speech Enhancement System - Dependencies
+
+# Audio processing
+torch>=2.0.0
+torchaudio>=2.0.0
+librosa>=0.10.0
+soundfile>=0.12.0
+scipy>=1.10.0
+numpy>=1.24.0
+
+# Evaluation metrics
+pesq>=0.0.4
+pystoi>=0.3.3
+
+# Data handling
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# Optional: for demo
+sounddevice>=0.4.6
